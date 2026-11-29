@@ -40,7 +40,7 @@
    "cid": 14467545,
    "usuario": "SPX5000Trading",
    "invertido": 498.75,
-   "valor": 444.41,
+   "valor": 443.57,
    "entrada": "2026-09-29",
    "ref_mes": "2026-11",
    "ref_mtd": -4.93,
@@ -72,7 +72,7 @@
    "cid": 13178325,
    "usuario": "Cosminpa",
    "invertido": 498.75,
-   "valor": 427.99,
+   "valor": 427.94,
    "entrada": "2026-09-29",
    "ref_mes": "2026-11",
    "ref_mtd": -7.15,
@@ -88,7 +88,7 @@
    "cid": 27294891,
    "usuario": "nichory",
    "invertido": 498.75,
-   "valor": 414.16,
+   "valor": 413.94,
    "entrada": "2026-09-29",
    "ref_mes": "2026-11",
    "ref_mtd": -8.19,
@@ -859,6 +859,12 @@
    "valor": 4811.51,
    "referencia": 90.433,
    "msci": 180.1473
+  },
+  {
+   "fecha": "2026-11-29",
+   "valor": 4810.36,
+   "referencia": 90.424,
+   "msci": 180.1473
   }
  ],
  "registro": [
@@ -916,10 +922,10 @@
   "ref_mes": "2026-11",
   "ref_mtd": 0.0,
   "ref_valor": 95.7827609193115,
-  "valor": 90.433,
-  "ultimo_mtd": -5.585
+  "valor": 90.424,
+  "ultimo_mtd": -5.595000000000001
  },
- "ultima_ejecucion": "2026-11-28 16:46",
+ "ultima_ejecucion": "2026-11-29 16:47",
  "ultimo_error": null,
  "universo": 1127,
  "inicio_mes": {
