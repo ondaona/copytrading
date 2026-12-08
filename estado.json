@@ -8,7 +8,7 @@
    "cid": 1297388,
    "usuario": "einargust",
    "invertido": 498.75,
-   "valor": 502.07,
+   "valor": 496.67,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -0.35,
@@ -24,7 +24,7 @@
    "cid": 14467545,
    "usuario": "SPX5000Trading",
    "invertido": 498.75,
-   "valor": 441.24,
+   "valor": 430.23,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -5.81,
@@ -56,7 +56,7 @@
    "cid": 13178325,
    "usuario": "Cosminpa",
    "invertido": 498.75,
-   "valor": 427.39,
+   "valor": 421.73,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -7.03,
@@ -72,7 +72,7 @@
    "cid": 27294891,
    "usuario": "nichory",
    "invertido": 498.75,
-   "valor": 425.85,
+   "valor": 418.19,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -8.68,
@@ -88,7 +88,7 @@
    "cid": 25840812,
    "usuario": "Alexander_Dimov",
    "invertido": 498.75,
-   "valor": 486.0,
+   "valor": 477.93,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -4.01,
@@ -104,7 +104,7 @@
    "cid": 27165404,
    "usuario": "DaanDouwe",
    "invertido": 498.75,
-   "valor": 482.0,
+   "valor": 480.06,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -4.09,
@@ -120,7 +120,7 @@
    "cid": 10606890,
    "usuario": "Kastro67",
    "invertido": 498.75,
-   "valor": 466.65,
+   "valor": 457.08,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -7.37,
@@ -136,7 +136,7 @@
    "cid": 8238177,
    "usuario": "EraserRain",
    "invertido": 478.72,
-   "valor": 485.6,
+   "valor": 483.61,
    "entrada": "2026-11-01",
    "ref_mes": "2026-12",
    "ref_mtd": -2.24,
@@ -152,7 +152,7 @@
    "cid": 19844956,
    "usuario": "MarcelloMazzaro",
    "invertido": 470.35,
-   "valor": 506.58,
+   "valor": 501.35,
    "entrada": "2026-12-02",
    "ref_mes": "2026-12",
    "ref_mtd": -6.39,
@@ -907,6 +907,12 @@
    "valor": 4906.92,
    "referencia": 89.798,
    "msci": 180.6817
+  },
+  {
+   "fecha": "2026-12-08",
+   "valor": 4851.9,
+   "referencia": 88.645,
+   "msci": 181.5278
   }
  ],
  "registro": [
@@ -972,10 +978,10 @@
   "ref_mes": "2026-12",
   "ref_mtd": 0.0,
   "ref_valor": 90.48597424047357,
-  "valor": 89.798,
-  "ultimo_mtd": -0.76
+  "valor": 88.645,
+  "ultimo_mtd": -2.035
  },
- "ultima_ejecucion": "2026-12-07 21:04",
+ "ultima_ejecucion": "2026-12-08 19:56",
  "ultimo_error": null,
  "universo": 1082,
  "inicio_mes": {
@@ -984,10 +990,10 @@
   "msci": 182.3025
  },
  "mercado": {
-  "fecha": "2026-12-07",
-  "urth": 196.49989318847656,
-  "eurusd": 1.08755,
-  "msci_eur": 180.6817
+  "fecha": "2026-12-08",
+  "urth": 197.27000427246094,
+  "eurusd": 1.08672,
+  "msci_eur": 181.5278
  },
  "base": {
   "fecha": "2026-10-01",
