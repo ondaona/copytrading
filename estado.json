@@ -24,7 +24,7 @@
    "cid": 14467545,
    "usuario": "SPX5000Trading",
    "invertido": 498.75,
-   "valor": 429.68,
+   "valor": 430.23,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -5.81,
@@ -72,7 +72,7 @@
    "cid": 27294891,
    "usuario": "nichory",
    "invertido": 498.75,
-   "valor": 410.28,
+   "valor": 410.24,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -8.68,
@@ -120,7 +120,7 @@
    "cid": 10606890,
    "usuario": "Kastro67",
    "invertido": 498.75,
-   "valor": 450.6,
+   "valor": 450.51,
    "entrada": "2026-09-29",
    "ref_mes": "2026-12",
    "ref_mtd": -7.37,
@@ -152,7 +152,7 @@
    "cid": 19844956,
    "usuario": "MarcelloMazzaro",
    "invertido": 470.35,
-   "valor": 493.16,
+   "valor": 493.11,
    "entrada": "2026-12-02",
    "ref_mes": "2026-12",
    "ref_mtd": -6.39,
@@ -931,6 +931,12 @@
    "valor": 4836.13,
    "referencia": 87.595,
    "msci": 178.5551
+  },
+  {
+   "fecha": "2026-12-13",
+   "valor": 4827.21,
+   "referencia": 87.613,
+   "msci": 178.2092
   }
  ],
  "registro": [
@@ -996,10 +1002,10 @@
   "ref_mes": "2026-12",
   "ref_mtd": 0.0,
   "ref_valor": 90.48597424047357,
-  "valor": 87.595,
-  "ultimo_mtd": -3.1950000000000003
+  "valor": 87.613,
+  "ultimo_mtd": -3.175
  },
- "ultima_ejecucion": "2026-12-12 23:36",
+ "ultima_ejecucion": "2026-12-13 23:05",
  "ultimo_error": null,
  "universo": 1082,
  "inicio_mes": {
@@ -1010,8 +1016,8 @@
  "mercado": {
   "fecha": "2026-12-11",
   "urth": 192.16000366210938,
-  "eurusd": 1.07619,
-  "msci_eur": 178.5551
+  "eurusd": 1.07828,
+  "msci_eur": 178.2092
  },
  "base": {
   "fecha": "2026-10-01",
