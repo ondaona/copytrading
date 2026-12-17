@@ -949,6 +949,12 @@
    "valor": 4791.7,
    "referencia": 85.478,
    "msci": 175.3424
+  },
+  {
+   "fecha": "2026-12-17",
+   "valor": 4776.99,
+   "referencia": 85.478,
+   "msci": 175.6104
   }
  ],
  "registro": [
@@ -1017,7 +1023,7 @@
   "valor": 85.478,
   "ultimo_mtd": -5.535
  },
- "ultima_ejecucion": "2026-12-16 18:29",
+ "ultima_ejecucion": "2026-12-17 14:38",
  "ultimo_error": null,
  "universo": 1082,
  "inicio_mes": {
@@ -1027,9 +1033,9 @@
  },
  "mercado": {
   "fecha": "2026-12-16",
-  "urth": 187.1916046142578,
-  "eurusd": 1.06758,
-  "msci_eur": 175.3424
+  "urth": 188.05999755859375,
+  "eurusd": 1.07089,
+  "msci_eur": 175.6104
  },
  "base": {
   "fecha": "2026-10-01",
