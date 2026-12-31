@@ -1033,6 +1033,12 @@
    "valor": 5057.08,
    "referencia": 90.323,
    "msci": 187.2423
+  },
+  {
+   "fecha": "2026-12-31",
+   "valor": 5079.5,
+   "referencia": 90.282,
+   "msci": 185.582
   }
  ],
  "registro": [
@@ -1098,10 +1104,10 @@
   "ref_mes": "2026-12",
   "ref_mtd": 0.0,
   "ref_valor": 90.48597424047357,
-  "valor": 90.323,
-  "ultimo_mtd": -0.18
+  "valor": 90.282,
+  "ultimo_mtd": -0.225
  },
- "ultima_ejecucion": "2026-12-30 15:38",
+ "ultima_ejecucion": "2026-12-31 15:49",
  "ultimo_error": null,
  "universo": 1082,
  "inicio_mes": {
@@ -1110,10 +1116,10 @@
   "msci": 182.3025
  },
  "mercado": {
-  "fecha": "2026-12-30",
-  "urth": 198.94000244140625,
-  "eurusd": 1.06247,
-  "msci_eur": 187.2423
+  "fecha": "2026-12-31",
+  "urth": 196.3000030517578,
+  "eurusd": 1.05775,
+  "msci_eur": 185.582
  },
  "base": {
   "fecha": "2026-10-01",
